@@ -1,16 +1,36 @@
-## Hi there 👋
+## Hi, I'm Sarthak
 
-<!--
-**SarthakKumar-23/SarthakKumar-23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Smart Contract Developer focused on Solidity, smart contract security, and on-chain data analytics.
 
-Here are some ideas to get you started:
+## What I work with
+- Solidity
+- Foundry
+- EVM
+- Smart Contract Security
+- Blockchain Data Analytics
+- SQL
+- Ethereum
+- DeFi
+- Git & Github
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building
+
+I'm building and researching practical web3 systems, including:
+- Smart contracts and protocols
+- Security - focused Solidity projects
+- Foundry testing suites
+- On - chain analytics
+- DeFi and protocol research
+- Blockchain data pipelines
+
+## Current focus
+- Smart Contract Security
+- Solidity & EVM Development
+- On - Chain Data Analytics
+- Testing & Security Research
+
+## Connect
+- Linkedin: www.linkedin.com/in/sarthak-kumar-79a2083b2
+- Twitter (X): https://x.com/Sar192828
+
+I build in public and document what I learn through code, research, and technical analysis.
