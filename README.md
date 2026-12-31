@@ -30,7 +30,6 @@ I'm building and researching practical web3 systems, including:
 - Testing & Security Research
 
 ## Connect
-- Linkedin: www.linkedin.com/in/sarthak-kumar-79a2083b2
-- Twitter (X): https://x.com/Sar192828
+
 
 I build in public and document what I learn through code, research, and technical analysis.
